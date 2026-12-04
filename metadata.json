@@ -1,0 +1,8 @@
+{
+  "name": "Pensiamoci",
+  "description": "Pensiamoci – Let's think about it. An interconnected browser-based life and systems-thinking simulation game. Think beyond the obvious.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
